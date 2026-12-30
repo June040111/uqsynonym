@@ -1,0 +1,10 @@
+happy,glad,joyful,cheerful
+sad,unhappy,sorrowful,gloomy
+fast,quick,rapid,speedy
+small,little,tiny,miniature
+big,large,huge,giant
+smart,clever,intelligent,bright
+beautiful,pretty,attractive,lovely
+angry,mad,furious,irritated
+start,begin,commence,launch
+end,finish,conclude,complete
